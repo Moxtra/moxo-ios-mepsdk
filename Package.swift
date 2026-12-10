@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MEPSDKBinary",
-            url: "https://mxrepo.moxo.com/repository/customer-raw-releases/mepsdk/dynamic/Dynamic_MEPSDK_iOS_v10.14.0.zip",
-            checksum: "d75fb42ec8dbed9cdbaa53530a163549da64f678174240c231cc8c7127814d35"
+            url: "https://mxrepo.moxo.com/repository/customer-raw-releases/mepsdk/dynamic/Dynamic_MEPSDK_iOS_v10.12.7.zip",
+            checksum: "7643c6568fded761fc0ab6d62a6cd47bc35b39b6b34a051bfcf2a2a2c7408e59"
         )
     ]
 )
