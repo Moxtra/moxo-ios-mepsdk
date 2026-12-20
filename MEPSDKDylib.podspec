@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name        = "MEPSDKDylib"
-  s.version     = "10.14.0"
+  s.version     = "10.14.1"
   s.summary     = "Dynamic iOS SDK for the Moxo Engagement Platform"
 
   s.description = <<-DESC
@@ -14,9 +14,9 @@ MEP (Moxo Engagement Platform) is an SDK that enables partners to integrate Moxo
   s.platform      = :ios, "15.0"
   s.swift_version = "5.0"
 
-  # SHA256: d75fb42ec8dbed9cdbaa53530a163549da64f678174240c231cc8c7127814d35
+  # SHA256: 4dd191b7cdc5dd84395191a34840d51e90ec4ded2ebcd59128dd1cc47e12fc8d
   s.source = {
-    :http => "https://mxrepo.moxo.com/repository/customer-raw-releases/mepsdk/dynamic/Dynamic_MEPSDK_iOS_v10.14.0.zip"
+    :http => "https://mxrepo.moxo.com/repository/customer-raw-releases/mepsdk/dynamic/Dynamic_MEPSDK_iOS_v10.14.1.zip"
   }
 
   s.vendored_frameworks = "MEPSDK.xcframework"
